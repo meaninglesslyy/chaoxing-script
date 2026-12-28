@@ -2,6 +2,8 @@
 
 一个面向超星学习通（chaoxing.com）的油猴（Tampermonkey / Violentmonkey）脚本，可将**作业、章节测验、随堂练习**页面中的题目高保真地导出为可编辑文档，并在原版基础上新增了**题目解析提取、图片公式内联、表格还原、整图答案支持、章节名文件命名**等增强功能。
 
+[点击安装](https://greasyfork.org/zh-CN/scripts/613340-%E5%AD%A6%E4%B9%A0%E9%80%9A%E9%A2%98%E7%9B%AE%E5%AF%BC%E5%87%BA%E5%8A%A9%E6%89%8B)
+
 - 当前版本：**4.15**
 - 适用脚本管理器：Tampermonkey / Violentmonkey
 - 开源协议：**MIT License**
